@@ -18,7 +18,9 @@ This sample aimed at creating a simple **Java console application** to demonstra
  * If you use cmd prompt to run this program, Run the following before running javac
 
 `set classpath=C:\Program Files\Java\jdk1.8.0_112\jre\lib;%DERBY_INSTALL%\lib\derby.jar;` 
- * If you use Eclipse to run this program, `Right click PROJECT in Eclipse -> PROPERTIES -> BUILD PATH -> Add External JARs under LIBRARIES tab -> Add Derby.jar file`
+ * If you use Eclipse to run this program, 
+
+`Right click PROJECT in Eclipse -> PROPERTIES -> BUILD PATH -> Add External JARs under LIBRARIES tab -> Add Derby.jar file`
 
 ## # REFERENCES
 1. [UNDERSTAND PATH AND CLASSPATH](https://docs.oracle.com/javase/tutorial/essential/environment/paths.html)   
